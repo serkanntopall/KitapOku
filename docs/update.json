@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "7.1.0",
-  "apkUrl": "https://github.com/serkanntopall/KitapOku/releases/download/v7.1.0/KitapOku-v7.1-release.apk",
-  "sha256": "aec6944f5c5d26d1482e641ff3d34a5c8d86edc5425212ce209193a9818c0b05",
-  "releaseNotes": "KitapOku v7.1 — Kobo Ücretsiz e-Kitaplar linki düzeltildi, T.C. Kültür Bakanlığı resmi e-Kitap kütüphanesi eklendi ve dış bağlantı açılışı güçlendirildi."
+  "versionCode": 13,
+  "versionName": "7.2.0",
+  "apkUrl": "https://github.com/serkanntopall/KitapOku/releases/download/v7.2.0/KitapOku-v7.2-release.apk",
+  "sha256": "8dc48286c45b89e72b393f5056dbb6e5cafcb3a01e44762e12e926de2a68d217",
+  "releaseNotes": "KitapOku v7.2 — Günün Notu (okuduğun kitaptan günlük duygusal alıntı) + Günlük Bildirim, Ana Ekran Widget'ı, Alıntı Defterim, Sakin Okuma Arşivim (başlangıç–bitiş tarihleri & takvim), Akşam Otomatik AMOLED Modu ve Sana Özel Sürpriz Zarfı!"
 }
