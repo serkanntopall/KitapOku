@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "bannerTitle": "Keyifli Okumalar",
+  "bannerMessage": "Bu hafta senin için seçilmiş psikolojik ve dönem klasikleri vitrine eklendi. İyi okumalar!",
+  "spotlight": {
+    "identifier": "icimizideki_seytan",
+    "title": "İçimizdeki Şeytan",
+    "author": "Sabahattin Ali",
+    "pages": 260,
+    "year": "1940",
+    "description": "İstanbul'un kültürel atmosferinde Ömer ile Macide'nin tutkulu ve sorgulayıcı aşk hikâyesi.",
+    "tags": ["Türk Edebiyatı", "Psikolojik Roman", "Tam Metin"]
+  },
+  "shelves": [
+    {
+      "id": "shelf_weekly_picks",
+      "title": "Haftanın Özel Seçkisi",
+      "subtitle": "GitHub üzerinden canlı güncellenen ücretsiz tam metin klasikler",
+      "books": [
+        {
+          "identifier": "fyodor-mihailovic-dostoyevski-suc-ve-ceza",
+          "title": "Suç ve Ceza",
+          "author": "Fyodor Dostoyevski",
+          "pages": 650,
+          "year": "1866",
+          "description": "İnsan psikolojisinin ve vicdanın derinliklerine inen ölümsüz başyapıt.",
+          "tags": ["Psikolojik Roman", "Klasik"]
+        },
+        {
+          "identifier": "mir.az-32-sabahattin-ali-kuyucakli-yusuf",
+          "title": "Kuyucaklı Yusuf",
+          "author": "Sabahattin Ali",
+          "pages": 220,
+          "year": "1937",
+          "description": "Anadolu kasaba atmosferinde unutulmaz aşk ve onur hikâyesi.",
+          "tags": ["Türk Edebiyatı", "Dönem Romanı"]
+        },
+        {
+          "identifier": "honore-de-balzac-vadideki-zambak",
+          "title": "Vadideki Zambak",
+          "author": "Honoré de Balzac",
+          "pages": 320,
+          "year": "1835",
+          "description": "Tutku ve sadakat üzerine 19. yüzyıl Fransız edebiyatı klasiği.",
+          "tags": ["Dönem Romanı", "Klasik"]
+        }
+      ]
+    }
+  ]
+}
