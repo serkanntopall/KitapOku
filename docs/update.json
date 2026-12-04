@@ -1,0 +1,7 @@
+{
+  "versionCode": 11,
+  "versionName": "7.0.0",
+  "apkUrl": "https://github.com/serkanntopall/KitapOku/releases/download/v7.0.0/KitapOku-v7.0-release.apk",
+  "sha256": "b6fe3eff7c6f1c0bb23ee83f54f5f253a91187522468e641c7a7a0a8d7326c05",
+  "releaseNotes": "KitapOku v7.0 — Release imzalama, R8 koruma, yedekleme/geri yükleme, canlı vitrin, otomatik güncelleme ve KitapOku ile Aç desteği."
+}
