@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "7.0.0",
-  "apkUrl": "https://github.com/serkanntopall/KitapOku/releases/download/v7.0.0/KitapOku-v7.0-release.apk",
-  "sha256": "b6fe3eff7c6f1c0bb23ee83f54f5f253a91187522468e641c7a7a0a8d7326c05",
-  "releaseNotes": "KitapOku v7.0 — Release imzalama, R8 koruma, yedekleme/geri yükleme, canlı vitrin, otomatik güncelleme ve KitapOku ile Aç desteği."
+  "versionCode": 12,
+  "versionName": "7.1.0",
+  "apkUrl": "https://github.com/serkanntopall/KitapOku/releases/download/v7.1.0/KitapOku-v7.1-release.apk",
+  "sha256": "aec6944f5c5d26d1482e641ff3d34a5c8d86edc5425212ce209193a9818c0b05",
+  "releaseNotes": "KitapOku v7.1 — Kobo Ücretsiz e-Kitaplar linki düzeltildi, T.C. Kültür Bakanlığı resmi e-Kitap kütüphanesi eklendi ve dış bağlantı açılışı güçlendirildi."
 }
